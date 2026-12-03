@@ -88,7 +88,7 @@ jobs:
           egress-policy: audit
 
       - name: Record build timeline
-        uses: Kesin11/actions-timeline@v3
+        uses: Kesin11/actions-timeline@v4
         continue-on-error: true
         with:
           show-waiting-runner: true
@@ -268,7 +268,7 @@ jobs:
           egress-policy: audit
 
       - name: Record build timeline
-        uses: Kesin11/actions-timeline@v3
+        uses: Kesin11/actions-timeline@v4
         continue-on-error: true
         with:
           show-waiting-runner: true
@@ -416,7 +416,7 @@ jobs:
           egress-policy: audit
 
       - name: Record build timeline
-        uses: Kesin11/actions-timeline@v3
+        uses: Kesin11/actions-timeline@v4
         continue-on-error: true
         with:
           show-waiting-runner: true
